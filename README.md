@@ -2,6 +2,8 @@
 
 A demo application showcasing the features of the AJAX Form Generation Library in a real-world scenario: booking and reviewing guided tours. This app demonstrates multi-step forms, conditional logic, dynamic AJAX fields, modular validation, and form state persistence.
 
+[This project on GitLab](https://gitlab.fel.cvut.cz/ilienvik/reacttourdemo)
+
 [AJAX Form Generation Library on GitLab](https://gitlab.fel.cvut.cz/ilienvik/ajax_library)
 
 ---
